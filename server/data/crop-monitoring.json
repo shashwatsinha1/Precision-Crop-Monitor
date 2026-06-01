@@ -1,0 +1,384 @@
+{
+  "fields": [
+    {
+      "id": "north-plot",
+      "name": "North Plot",
+      "crop": "Wheat",
+      "areaHa": 18.4,
+      "source": "Sentinel-2 + IoT + weather",
+      "latitude": 28.611,
+      "longitude": 77.209,
+      "soilType": "Alluvial loam",
+      "sowingDate": "2026-04-18",
+      "irrigationType": "Drip",
+      "ndviSeries": [
+        {
+          "id": "8cc23777-3fa6-4f24-9440-14942bbdef05",
+          "date": "2026-05-26",
+          "ndvi": 0.63,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "7e08e502-fbe4-4845-8055-e068b9a0c97d",
+          "date": "2026-05-27",
+          "ndvi": 0.66,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "80768bfe-61ae-4a5b-a080-3e9aab1d0579",
+          "date": "2026-05-28",
+          "ndvi": 0.68,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "7f600880-5b24-4b0f-8b3f-7690cff9bf69",
+          "date": "2026-05-29",
+          "ndvi": 0.64,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "3d1f4248-4ada-44ee-ba8c-39fd2ae7aeed",
+          "date": "2026-05-30",
+          "ndvi": 0.58,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "40960dee-f2a4-4394-bda3-935a2ab4a910",
+          "date": "2026-05-31",
+          "ndvi": 0.55,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "d2f0d728-ea92-40ae-9d98-2e15a82d2b81",
+          "date": "2026-06-01",
+          "ndvi": 0.53,
+          "source": "copernicus-stac-estimate",
+          "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042"
+        }
+      ]
+    },
+    {
+      "id": "east-block",
+      "name": "East Block",
+      "crop": "Paddy",
+      "areaHa": 23.1,
+      "source": "Sentinel-2 + IoT + weather",
+      "latitude": 28.602,
+      "longitude": 77.221,
+      "soilType": "Clay loam",
+      "sowingDate": "2026-04-08",
+      "irrigationType": "Flood",
+      "ndviSeries": [
+        {
+          "id": "7faaaf96-d61f-448c-b6e9-7524ea535dfb",
+          "date": "2026-05-26",
+          "ndvi": 0.72,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "5e8c4c62-18ac-4019-b71f-3794f75210dc",
+          "date": "2026-05-27",
+          "ndvi": 0.75,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "4a5040b9-b94f-4d90-8368-fc966ea0d184",
+          "date": "2026-05-28",
+          "ndvi": 0.73,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "405342ef-912a-45d5-a92c-e73eab15572d",
+          "date": "2026-05-29",
+          "ndvi": 0.7,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "d037acab-464a-4749-926a-a9790c9f1558",
+          "date": "2026-05-30",
+          "ndvi": 0.69,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "684b4da6-d892-4f48-80be-d294dfad8010",
+          "date": "2026-05-31",
+          "ndvi": 0.67,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "72e3a161-1243-4fc4-a130-614426bd2931",
+          "date": "2026-06-01",
+          "ndvi": 0.57,
+          "source": "copernicus-stac-estimate",
+          "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042"
+        }
+      ]
+    },
+    {
+      "id": "trial-strip",
+      "name": "Trial Strip",
+      "crop": "Mustard",
+      "areaHa": 9.7,
+      "source": "Sentinel-2 + IoT + weather",
+      "latitude": 28.592,
+      "longitude": 77.198,
+      "soilType": "Sandy loam",
+      "sowingDate": "2026-04-25",
+      "irrigationType": "Sprinkler",
+      "ndviSeries": [
+        {
+          "id": "4ef8d4b2-27df-4be1-9f2e-6ebb32e57dab",
+          "date": "2026-05-26",
+          "ndvi": 0.49,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "4f65ac22-47b1-4756-8187-9d9d85ecc4aa",
+          "date": "2026-05-27",
+          "ndvi": 0.51,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "da18b566-bce0-4d94-bc2e-a45e264a4a72",
+          "date": "2026-05-28",
+          "ndvi": 0.47,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "d050ca56-6102-4829-b25e-f4f4ca011a7b",
+          "date": "2026-05-29",
+          "ndvi": 0.44,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "63a6a825-1728-49df-a4ce-c38ca7b71fcc",
+          "date": "2026-05-30",
+          "ndvi": 0.4,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "9e05f856-4e7e-44cc-bca0-91b5ad5705bf",
+          "date": "2026-05-31",
+          "ndvi": 0.39,
+          "source": "seed",
+          "sceneId": null
+        },
+        {
+          "id": "8d6721f1-f26d-404a-81b7-afc37731d8c8",
+          "date": "2026-06-01",
+          "ndvi": 0.35,
+          "source": "copernicus-stac-estimate",
+          "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042"
+        }
+      ]
+    }
+  ],
+  "sensorReadings": [
+    {
+      "id": "fb2ed312-3fe3-4071-ae6c-ca1a65bd953d",
+      "fieldId": "north-plot",
+      "deviceId": "soil-node-001",
+      "createdAt": "2026-06-01T17:21:02.020Z",
+      "soilMoisture": 28,
+      "humidity": 55,
+      "temperature": 32,
+      "ph": 6.9
+    },
+    {
+      "id": "55e6eaf9-efb4-480f-b317-6674a232f3d7",
+      "fieldId": "east-block",
+      "deviceId": "soil-node-002",
+      "createdAt": "2026-06-01T17:27:02.020Z",
+      "soilMoisture": 44,
+      "humidity": 71,
+      "temperature": 29.4,
+      "ph": 6.3
+    },
+    {
+      "id": "a3a88060-37d1-4ff4-9f9b-97f7bcfc5cab",
+      "fieldId": "trial-strip",
+      "deviceId": "soil-node-003",
+      "createdAt": "2026-06-01T17:33:02.020Z",
+      "soilMoisture": 23,
+      "humidity": 47,
+      "temperature": 34.1,
+      "ph": 7.2
+    },
+    {
+      "id": "fe8fbdf8-ebf3-429c-9a9f-19e4639bc5a5",
+      "createdAt": "2026-06-01T17:50:50.136Z",
+      "fieldId": "north-plot",
+      "deviceId": "manual-console",
+      "soilMoisture": 29,
+      "humidity": 61,
+      "temperature": 32,
+      "ph": 6.7
+    },
+    {
+      "id": "0eaa7b52-4878-4c71-979b-d66a08260c8b",
+      "createdAt": "2026-06-01T17:50:56.170Z",
+      "fieldId": "north-plot",
+      "deviceId": "manual-console",
+      "soilMoisture": 30,
+      "humidity": 61,
+      "temperature": 32,
+      "ph": 6.7
+    },
+    {
+      "id": "2abdce31-3582-403f-93c7-16fd68e07b95",
+      "createdAt": "2026-06-01T17:53:09.826Z",
+      "fieldId": "east-block",
+      "deviceId": "manual-console",
+      "soilMoisture": 18,
+      "humidity": 72,
+      "temperature": 38,
+      "ph": 6.5
+    }
+  ],
+  "weather": {
+    "north-plot": {
+      "provider": "Open-Meteo",
+      "fetchedAt": "2026-06-01T17:59:14.006Z",
+      "temperature": 27.5,
+      "humidity": 58,
+      "precipitation": 0,
+      "windSpeed": 6.5,
+      "soilMoistureEstimate": 37.5,
+      "evapotranspiration": 0.04
+    },
+    "east-block": {
+      "provider": "Open-Meteo",
+      "fetchedAt": "2026-06-01T17:59:15.371Z",
+      "temperature": 27.5,
+      "humidity": 58,
+      "precipitation": 0,
+      "windSpeed": 6.5,
+      "soilMoistureEstimate": 37.5,
+      "evapotranspiration": 0.04
+    },
+    "trial-strip": {
+      "provider": "Open-Meteo",
+      "fetchedAt": "2026-06-01T17:59:15.809Z",
+      "temperature": 27.5,
+      "humidity": 58,
+      "precipitation": 0,
+      "windSpeed": 6.5,
+      "soilMoistureEstimate": 37.5,
+      "evapotranspiration": 0.04
+    }
+  },
+  "satelliteScenes": {
+    "north-plot": {
+      "provider": "Copernicus Data Space STAC",
+      "fetchedAt": "2026-06-01T17:59:15.191Z",
+      "status": "Scene found",
+      "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042",
+      "datetime": "2026-05-28T05:26:39.024000Z",
+      "cloudCover": 11.8,
+      "platform": "sentinel-2b",
+      "collection": "sentinel-2-l2a"
+    },
+    "east-block": {
+      "provider": "Copernicus Data Space STAC",
+      "fetchedAt": "2026-06-01T17:59:15.632Z",
+      "status": "Scene found",
+      "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042",
+      "datetime": "2026-05-28T05:26:39.024000Z",
+      "cloudCover": 11.8,
+      "platform": "sentinel-2b",
+      "collection": "sentinel-2-l2a"
+    },
+    "trial-strip": {
+      "provider": "Copernicus Data Space STAC",
+      "fetchedAt": "2026-06-01T17:59:16.251Z",
+      "status": "Scene found",
+      "sceneId": "S2B_MSIL2A_20260528T052639_N0512_R105_T43RGM_20260528T091042",
+      "datetime": "2026-05-28T05:26:39.024000Z",
+      "cloudCover": 11.8,
+      "platform": "sentinel-2b",
+      "collection": "sentinel-2-l2a"
+    }
+  },
+  "alerts": [
+    {
+      "id": "alert-east-block",
+      "fieldId": "east-block",
+      "title": "Watch risk in East Block",
+      "message": "Increase scouting frequency and compare next satellite pass with ground sensor readings.",
+      "priority": "Medium",
+      "createdAt": "2026-06-01T17:59:16.266Z"
+    },
+    {
+      "id": "alert-trial-strip",
+      "fieldId": "trial-strip",
+      "title": "Watch risk in Trial Strip",
+      "message": "Increase scouting frequency and compare next satellite pass with ground sensor readings.",
+      "priority": "Medium",
+      "createdAt": "2026-06-01T17:59:16.266Z"
+    }
+  ],
+  "auditLog": [
+    {
+      "id": "00f88117-eac8-44a2-b134-20702da9f001",
+      "type": "refresh",
+      "createdAt": "2026-06-01T17:59:16.252Z",
+      "results": [
+        {
+          "fieldId": "north-plot",
+          "weather": "ok",
+          "satellite": "ok"
+        },
+        {
+          "fieldId": "east-block",
+          "weather": "ok",
+          "satellite": "ok"
+        },
+        {
+          "fieldId": "trial-strip",
+          "weather": "ok",
+          "satellite": "ok"
+        }
+      ]
+    },
+    {
+      "id": "e831516d-1928-49cb-9930-6d86fb21c0c4",
+      "type": "refresh",
+      "createdAt": "2026-06-01T17:51:20.463Z",
+      "results": [
+        {
+          "fieldId": "north-plot",
+          "weather": "ok",
+          "satellite": "ok"
+        },
+        {
+          "fieldId": "east-block",
+          "weather": "ok",
+          "satellite": "ok"
+        },
+        {
+          "fieldId": "trial-strip",
+          "weather": "ok",
+          "satellite": "ok"
+        }
+      ]
+    }
+  ],
+  "lastRefreshAt": "2026-06-01T17:59:16.252Z"
+}
